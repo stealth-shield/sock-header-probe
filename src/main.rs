@@ -11,3 +11,5 @@ fn main() -> std::io::Result<()> {
     if !quiet { println!("{}", "#".repeat((start.elapsed().as_millis() as usize).clamp(1, 40))); }
     Ok(())
 }
+#[allow(dead_code)]
+fn trim_newlines(s: &str) -> &str { s.trim_end_matches(['\r', '\n']) }
