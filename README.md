@@ -1,0 +1,1 @@
+Connects to a local Unix socket serving invoice PDFs, probes HTTP response headers, and plots a minimal ASCII latency bar unless -q is set.
